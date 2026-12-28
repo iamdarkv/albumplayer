@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Đĩa Nhạc 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:wght@400;700&family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Be+Vietnam+Pro:wght@400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css"></head><body data-theme="linear">
+<canvas id="three-canvas"></canvas><div id="grain"></div>
+<header class="g"><button id="bPanel">Studio</button><label class="file">Thêm nhạc và lời<input id="files" type="file" multiple accept=".mp3,.wav,.flac,.m4a,.lrc,audio/*"></label><button id="bDemo">Nhạc demo</button></header>
+<aside id="panel" class="g hide">
+<div id="list"></div>
+<label>Vật thể của bài này</label><select id="obj"></select>
+<label>Chất liệu</label><select id="mat"></select>
+<label>Phong cách</label><select id="theme"></select>
+<label>Phông chữ</label><select id="font"></select>
+<label>Màu nền riêng <input id="color" type="color"></label>
+<label class="file">Tải ảnh nền<input id="img" type="file" accept="image/*"></label>
+<label>Độ mờ ảnh<input id="blur" type="range" max="30" value="0"></label>
+<label>Lớp phủ tối<input id="dark" type="range" max="90" value="30"></label>
+</aside>
+<div id="ly"></div>
+<footer id="bar" class="g">
+<input id="seek" type="range" max="1000" value="0" aria-label="Tua">
+<div id="ctl"><span id="title">Kéo thả nhạc và file .lrc vào đây</span><span id="time">0:00</span>
+<button id="bShuf">Trộn</button><button id="bPrev">Trước</button><button id="bPlay">Phát</button><button id="bNext">Sau</button><button id="bRep">Lặp</button>
+<input id="vol" type="range" max="1" step=".01" value=".8" aria-label="Âm lượng">
+<button id="bLy" class="on">Lời</button><button id="bPos">Vị trí lời</button><button id="bZen">Zen</button></div></footer>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="./js/app.js"></script></body></html>
